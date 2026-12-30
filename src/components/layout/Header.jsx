@@ -2,6 +2,7 @@ import Button from '../ui/Button'
 import { navItems } from '../../data/navigation'
 import { useMenu } from '../../hooks/useMenu'
 import { SERVICE_NAME } from '../../utils/constants'
+import { whatsappLink } from '../../utils/whatsapp'
 
 function Header({ openWhatsAppSelector }) {
   const { menuOpen, toggleMenu, closeMenu } = useMenu()
@@ -10,7 +11,7 @@ function Header({ openWhatsAppSelector }) {
     <header className="sticky top-0 z-30 border-b border-stone-200 bg-white/95 backdrop-blur">
       <div className="mx-auto flex min-h-[76px] w-[min(1140px,calc(100%-40px))] items-center gap-6">
         <a href="#inicio" onClick={closeMenu} className="flex shrink-0 items-center gap-2.5 font-display text-[15px] font-bold leading-none">
-          <span className="grid h-10 w-10 place-items-center rounded-md bg-yellow-400 text-xs">TE</span>
+          <img src={Logo} alt="Logo da Emidio Transportes" className="h-16 w-16 shrink-0 object-contain" />
           <span>
             {SERVICE_NAME}
             <small className="mt-1 block font-body text-[9px] font-semibold uppercase tracking-[.12em] text-zinc-500">Transporte escolar</small>

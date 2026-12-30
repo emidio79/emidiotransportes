@@ -1,9 +1,18 @@
 import { SERVICE_NAME } from '../../utils/constants'
+<<<<<<< HEAD
+import { whatsappLink } from '../../utils/whatsapp'
+import Logo from '../../assets/images/logo_rodape.png'
+=======
+>>>>>>> 5edb7328cef4c50862033e150045f3b16891ec25
 
 function Footer({ openWhatsAppSelector }) {
   return (
     <footer className="bg-zinc-950 pt-11 text-white">
       <div className="mx-auto grid w-[min(1140px,calc(100%-40px))] gap-6 pb-10 sm:grid-cols-[1fr_auto] sm:items-center">
+<<<<<<< HEAD
+        <a href="#inicio" className="flex items-center gap-2.5 font-display text-[15px] font-bold leading-none">
+          <img src={Logo} alt="Logo da Emidio Transportes" className="h-16 w-16 shrink-0 object-contain" />
+=======
         <a
           href="#inicio"
           className="flex items-center gap-2.5 font-display text-[15px] font-bold leading-none"
@@ -12,6 +21,7 @@ function Footer({ openWhatsAppSelector }) {
             TE
           </span>
 
+>>>>>>> 5edb7328cef4c50862033e150045f3b16891ec25
           <span>
             {SERVICE_NAME}
 
